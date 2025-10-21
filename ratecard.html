@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Dennis Maina | Affordable Web Development | Websites, Online Stores & Business Systems</title>
+    
+    <!-- Comprehensive Meta Description for SEO -->
+    <meta name="description" content="Get professional websites, online stores, and business systems at affordable prices. Dennis Maina offers custom web solutions for small businesses in Kenya." />
+
+    <!-- Strategic Keywords for SEO -->
+    <meta name="keywords" content="affordable website Kenya, cheap online store, business website Nairobi, M-Pesa payment integration, simple POS system, website maintenance Kenya" />
+
+    <!-- Robots Meta Tag -->
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dennis-maina.vercel.app" />
+
+    <!-- Open Graph Tags for Social Media -->
+    <meta property="og:title" content="Dennis Maina | Affordable Web Development | Websites, Online Stores & Business Systems" />
+    <meta property="og:description" content="Professional websites and online stores at prices small businesses can afford. Get your business online today!" />
+    <meta property="og:image" content="https://dennis-maina.vercel.app/images/dennis-maina-og-image.jpg" />
+    <meta property="og:url" content="https://dennis-maina.vercel.app" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dennis Maina - Web Development" />
+    <meta property="og:locale" content="en_KE" />
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dennis Maina | Affordable Web Development | Websites & Online Stores" />
+    <meta name="twitter:description" content="Get professional websites and online stores at affordable prices for your small business." />
+    <meta name="twitter:image" content="https://dennis-maina.vercel.app/images/dennis-maina-twitter-image.jpg" />
+    <meta name="twitter:site" content="@DennisMaina" />
+
+    <!-- Additional Meta Tags for SEO -->
+    <meta name="author" content="Dennis Maina" />
+    <meta name="theme-color" content="#4F46E5" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+    <!-- Structured Data / Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Dennis Maina",
+      "jobTitle": "Web Developer & Software Engineer",
+      "description": "Affordable web development services for small businesses in Kenya, specializing in websites, online stores, and business systems.",
+      "url": "https://dennis-maina.vercel.app",
+      "sameAs": [
+        "https://www.linkedin.com/in/maina-mwangi/",
+        "https://medium.com/@Wamwagii"
+      ],
+      "knowsAbout": [
+        "Website Development",
+        "Online Stores", 
+        "Business Systems",
+        "M-Pesa Integration",
+        "Website Maintenance"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KE",
+        "addressRegion": "Nairobi"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Web Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website Development",
+              "description": "Professional websites for businesses"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Online Stores",
+              "description": "E-commerce websites for selling products online"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business Systems",
+              "description": "Custom systems for business operations"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "M-Pesa Integration",
+              "description": "M-Pesa payment integration for websites"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website Maintenance",
+              "description": "Ongoing website support and updates"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+
+    <!-- TailwindCSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#10B981',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-white">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
+            <!-- Logo -->
+            <div class="flex lg:flex-1">
+                <a href="index.html" class="-m-1.5 p-1.5">
+                    <span class="sr-only">Dennis Maina</span>
+                    <span class="text-2xl font-bold text-gray-900">DM</span>
+                </a>
+            </div>
+
+            <!-- Mobile menu button -->
+            <div class="flex lg:hidden">
+                <button id="mobile-menu-button" type="button" class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700">
+                    <span class="sr-only">Open main menu</span>
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden lg:flex lg:gap-x-12">
+                <a href="work.html" class="text-sm font-semibold text-gray-900 hover:text-indigo-600">Work</a>
+                <a href="about.html" class="text-sm font-semibold text-gray-900 hover:text-indigo-600">About</a>
+                <a href="gallery.html" class="text-sm font-semibold text-gray-900 hover:text-indigo-600">Gallery</a>
+                <a href="ratecard.html" class="text-sm font-semibold text-gray-900 hover:text-indigo-600">Pricing</a>
+                <a href="contact.html" class="text-sm font-semibold text-gray-900 hover:text-indigo-600">Contact</a>
+            </div>
+
+            <div class="hidden lg:flex lg:flex-1 lg:justify-end">
+                <a href="mailto:dev@dennismaina.xyz" class="text-sm font-semibold text-gray-900 hover:text-indigo-600">Let's talk <span aria-hidden="true">&rarr;</span></a>
+            </div>
+        </nav>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="lg:hidden hidden" role="dialog" aria-modal="true">
+            <!-- Background backdrop -->
+            <div id="mobile-menu-backdrop" class="fixed inset-0 z-50 hidden"></div>
+            <div class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
+                <div class="flex items-center justify-between">
+                    <a href="index.html" class="-m-1.5 p-1.5">
+                        <span class="sr-only">Dennis Maina</span>
+                        <span class="text-2xl font-bold text-gray-900">DM</span>
+                    </a>
+                    <button id="mobile-menu-close-button" type="button" class="-m-2.5 rounded-md p-2.5 text-gray-700">
+                        <span class="sr-only">Close menu</span>
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+                <div class="mt-6 flow-root">
+                    <div class="-my-6 divide-y divide-gray-500/10">
+                        <div class="space-y-2 py-6">
+                            <a href="work.html" class="-mx-3 block rounded-lg px-3 py-2 text-base font-semibold text-gray-900 hover:bg-gray-50">Work</a>
+                            <a href="about.html" class="-mx-3 block rounded-lg px-3 py-2 text-base font-semibold text-gray-900 hover:bg-gray-50">About</a>
+                            <a href="gallery.html" class="-mx-3 block rounded-lg px-3 py-2 text-base font-semibold text-gray-900 hover:bg-gray-50">Gallery</a>
+                            <a href="ratecard.html" class="-mx-3 block rounded-lg px-3 py-2 text-base font-semibold text-gray-900 hover:bg-gray-50">Pricing</a>
+                            <a href="contact.html" class="-mx-3 block rounded-lg px-3 py-2 text-base font-semibold text-gray-900 hover:bg-gray-50">Contact</a>
+                        </div>
+                        <div class="py-6">
+                            <a href="mailto:dev@dennismaina.xyz" class="-mx-3 block rounded-lg px-3 py-2.5 text-base font-semibold text-gray-900 hover:bg-gray-50">Let's talk</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative isolate px-4 sm:px-6 pt-24 lg:px-8 min-h-screen">
+        <!-- Decorative background -->
+        <div class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80" aria-hidden="true">
+            <div class="relative left-[calc(50%-11rem)] aspect-1155/678 w-[36.125rem] -translate-x-1/2 rotate-[30deg] bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%-30rem)] sm:w-[72.1875rem]" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
+        </div>
+
+        <!-- Rate Card Section -->
+        <section class="mx-auto max-w-4xl px-4 py-16 sm:px-6 sm:py-24">
+            <div class="mb-12 sm:mb-16 text-center">
+                <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">Simple, Affordable Pricing</h1>
+                <p class="mt-3 text-lg sm:text-xl text-gray-600">Professional websites at prices small businesses can afford</p>
+            </div>
+
+            <!-- Pricing Sections - Stacked List -->
+            <div class="space-y-8">
+                <!-- Business Websites -->
+                <div class="space-y-4">
+                    <h2 class="text-xl sm:text-2xl font-bold text-indigo-600 pb-2">Business Websites</h2>
+                    
+                    <div class="divide-y divide-gray-200 bg-white rounded-lg shadow-sm border border-gray-100">
+                        <!-- Package 1 -->
+                        <div class="p-5 sm:p-6">
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-lg font-semibold text-gray-900">Simple Business Website</h3>
+                                    <p class="mt-1 text-sm text-gray-500">Perfect for small businesses - includes 5 pages, contact form, and mobile-friendly design</p>
+                                    <div class="mt-2 flex items-center text-sm text-green-600">
+                                        <svg class="h-4 w-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span>Great for starting online</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4 text-right">
+                                    <p class="text-lg font-bold text-indigo-600 whitespace-nowrap">KES 28,000</p>
+                                    <p class="text-sm text-gray-500">One-time payment</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Package 2 -->
+                        <div class="p-5 sm:p-6">
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-lg font-semibold text-gray-900">Professional Business Website</h3>
+                                    <p class="mt-1 text-sm text-gray-500">For growing businesses - includes up to 10 pages, image gallery, and social media integration</p>
+                                    <div class="mt-2 flex items-center text-sm text-green-600">
+                                        <svg class="h-4 w-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span>Most popular choice</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4 text-right">
+                                    <p class="text-lg font-bold text-indigo-600 whitespace-nowrap">KES 45,000</p>
+                                    <p class="text-sm text-gray-500">One-time payment</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Online Stores -->
+                <div class="space-y-4">
+                    <h2 class="text-xl sm:text-2xl font-bold text-indigo-600 pb-2">Online Stores</h2>
+                    
+                    <div class="bg-white divide-y divide-gray-200 rounded-lg shadow-sm border border-gray-100">
+                        <!-- Package 1 -->
+                        <div class="p-5 sm:p-6">
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-lg font-semibold text-gray-900">Basic Online Store</h3>
+                                    <p class="mt-1 text-sm text-gray-500">Sell up to 50 products online with secure payments and order management</p>
+                                    <div class="mt-2 flex items-center text-sm text-green-600">
+                                        <svg class="h-4 w-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span>Start selling online today</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4 text-right">
+                                    <p class="text-lg font-bold text-indigo-600 whitespace-nowrap">KES 65,000</p>
+                                    <p class="text-sm text-gray-500">One-time payment</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Package 2 -->
+                        <div class="p-5 sm:p-6">
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-lg font-semibold text-gray-900">Advanced Online Store</h3>
+                                    <p class="mt-1 text-sm text-gray-500">Unlimited products, customer accounts, discount codes, and advanced features</p>
+                                    <div class="mt-2 flex items-center text-sm text-green-600">
+                                        <svg class="h-4 w-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span>For serious online businesses</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4 text-right">
+                                    <p class="text-lg font-bold text-indigo-600 whitespace-nowrap">KES 95,000</p>
+                                    <p class="text-sm text-gray-500">One-time payment</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Systems -->
+                <div class="space-y-4">
+                    <h2 class="text-xl sm:text-2xl font-bold text-indigo-600 pb-2">Business Systems</h2>
+                    
+                    <div class="bg-white divide-y divide-gray-200 rounded-lg shadow-sm border border-gray-100">
+                        <!-- Package 1 -->
+                        <div class="p-5 sm:p-6">
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-lg font-semibold text-gray-900">Simple POS System</h3>
+                                    <p class="mt-1 text-sm text-gray-500">Basic sales tracking, inventory management, and simple reports for small shops</p>
+                                    <div class="mt-2 flex items-center text-sm text-green-600">
+                                        <svg class="h-4 w-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span>Manage your shop easily</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4 text-right">
+                                    <p class="text-lg font-bold text-indigo-600 whitespace-nowrap">KES 50,000</p>
+                                    <p class="text-sm text-gray-500">One-time payment</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Package 2 -->
+                        <div class="p-5 sm:p-6">
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-lg font-semibold text-gray-900">POS with M-Pesa</h3>
+                                    <p class="mt-1 text-sm text-gray-500">Full POS system with M-Pesa payment integration and advanced business reports</p>
+                                    <div class="mt-2 flex items-center text-sm text-green-600">
+                                        <svg class="h-4 w-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span>Accept M-Pesa payments</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4 text-right">
+                                    <p class="text-lg font-bold text-indigo-600 whitespace-nowrap">KES 65,000</p>
+                                    <p class="text-sm text-gray-500">One-time payment</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- M-Pesa Integration -->
+                <div class="space-y-4">
+                    <h2 class="text-xl sm:text-2xl font-bold text-indigo-600 pb-2">M-Pesa Payments</h2>
+                    
+                    <div class="bg-white divide-y divide-gray-200 rounded-lg shadow-sm border border-gray-100">
+                        <!-- Package 1 -->
+                        <div class="p-5 sm:p-6">
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-lg font-semibold text-gray-900">M-Pesa Payment Integration</h3>
+                                    <p class="mt-1 text-sm text-gray-500">Add M-Pesa payments to your existing website or online store</p>
+                                    <div class="mt-2 flex items-center text-sm text-green-600">
+                                        <svg class="h-4 w-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span>Accept payments easily</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4 text-right">
+                                    <p class="text-lg font-bold text-indigo-600 whitespace-nowrap">KES 15,000</p>
+                                    <p class="text-sm text-gray-500">One-time payment</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Website Care -->
+                <div class="space-y-4">
+                    <h2 class="text-xl sm:text-2xl font-bold text-indigo-600 pb-2">Website Care & Support</h2>
+                    
+                    <div class="bg-white divide-y divide-gray-200 rounded-lg shadow-sm border border-gray-100">
+                        <!-- Package 1 -->
+                        <div class="p-5 sm:p-6">
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-lg font-semibold text-gray-900">Basic Website Care</h3>
+                                    <p class="mt-1 text-sm text-gray-500">Monthly updates, security checks, and basic content changes</p>
+                                    <div class="mt-2 flex items-center text-sm text-green-600">
+                                        <svg class="h-4 w-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span>Keep your website running smoothly</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4 text-right">
+                                    <p class="text-lg font-bold text-indigo-600 whitespace-nowrap">KES 3,500</p>
+                                    <p class="text-sm text-gray-500">Per month</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Package 2 -->
+                        <div class="p-5 sm:p-6">
+                            <div class="flex justify-between items-start">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-lg font-semibold text-gray-900">Website Speed Boost</h3>
+                                    <p class="mt-1 text-sm text-gray-500">Make your existing website faster and more Google-friendly</p>
+                                    <div class="mt-2 flex items-center text-sm text-green-600">
+                                        <svg class="h-4 w-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                        </svg>
+                                        <span>Improve your Google ranking</span>
+                                    </div>
+                                </div>
+                                <div class="ml-4 text-right">
+                                    <p class="text-lg font-bold text-indigo-600 whitespace-nowrap">KES 8,000</p>
+                                    <p class="text-sm text-gray-500">One-time service</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- What's Included -->
+                <div class="space-y-4">
+                    <h2 class="text-xl sm:text-2xl font-bold text-indigo-600 border-indigo-100 pb-2">What You Get</h2>
+                    
+                    <div class="bg-white p-5 sm:p-6 rounded-lg shadow-sm border border-gray-100">
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <svg class="h-5 w-5 flex-shrink-0 text-indigo-500 mt-0.5 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span class="text-gray-700"><strong class="text-gray-900">Clear pricing</strong> - No hidden costs or surprise fees</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="h-5 w-5 flex-shrink-0 text-indigo-500 mt-0.5 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span class="text-gray-700"><strong class="text-gray-900">Personal support</strong> - Work directly with me, no middlemen</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="h-5 w-5 flex-shrink-0 text-indigo-500 mt-0.5 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span class="text-gray-700"><strong class="text-gray-900">Free revisions</strong> - I'll make changes until you're happy</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="h-5 w-5 flex-shrink-0 text-indigo-500 mt-0.5 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                                <span class="text-gray-700"><strong class="text-gray-900">Free support</strong> - 30 days of free help after launch</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CTA -->
+                <div class="text-center pt-8">
+                    <h2 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3">Ready to Get Started?</h2>
+                    <p class="text-lg text-gray-600 mb-6">Let's discuss your project and find the perfect solution for your budget</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="mailto:mainawamwagii@gmail.com" class="inline-flex items-center justify-center rounded-full bg-indigo-600 px-5 sm:px-6 py-3 text-base sm:text-lg font-medium text-white shadow-sm hover:bg-indigo-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-colors duration-200">
+                            Get Free Consultation
+                            <svg class="ml-2 -mr-1 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+                            </svg>
+                        </a>
+                        <a href="https://api.whatsapp.com/send?phone=+254717340777" class="inline-flex items-center justify-center rounded-full bg-green-600 px-5 sm:px-6 py-3 text-base sm:text-lg font-medium text-white shadow-sm hover:bg-green-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-600 transition-colors duration-200">
+                            Chat on WhatsApp
+                            <svg class="ml-2 -mr-1 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-black text-white px-6 py-12 rounded-t-3xl w-full">
+        <div class="absolute inset-0 -z-10">
+            <div class="absolute inset-x-0 -top-40 transform-gpu overflow-hidden blur-3xl">
+                <div class="relative left-[calc(50%+3rem)] aspect-1155/678 w-[36.125rem] -translate-x-1/2 bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%+36rem)] sm:w-[72.1875rem]" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl sm:text-5xl font-light mb-8">Follow Me</h2>
+
+            <div class="space-y-4 mb-12">
+                <a href="https://www.behance.net/wamwagii"
+                   class="flex justify-between items-center text-xl sm:text-2xl text-white border-b border-gray-700 hover:text-indigo-400 transition-colors font-light py-2"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <span>Behance</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/maina-mwangi/"
+                   class="flex justify-between items-center text-xl sm:text-2xl text-white border-b border-gray-700 hover:text-indigo-400 transition-colors font-light py-2"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <span>LinkedIn</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                    </svg>
+                </a>
+                <a href="https://medium.com/@Wamwagii"
+                   class="flex justify-between items-center text-xl sm:text-2xl text-white border-b border-gray-700 hover:text-indigo-400 transition-colors font-light py-2"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <span>Medium</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                    </svg>
+                </a>
+            </div>
+
+            <div class="text-center">
+                <h4 class="text-3xl sm:text-4xl font-light mb-2">Have an idea?</h4>
+                <p class="text-xl sm:text-2xl mb-8 font-light">Tell me about it</p>
+
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-6 sm:gap-12">
+                    <a href="mailto:mainawamwagii@gmail.com" class="text-xl sm:text-2xl text-white hover:text-indigo-400 transition-colors font-light">mainawamwagii@gmail.com</a>
+                    <a href="https://api.whatsapp.com/send?phone=+254717340777" class="text-xl sm:text-2xl text-white hover:text-indigo-400 transition-colors font-light">+254 717 340 777</a>
+                </div>
+
+                <p class="mt-12 text-xl sm:text-2xl font-light">Signed, Dennis Maina</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

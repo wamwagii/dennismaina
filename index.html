@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Dennis Maina | Affordable Web Development | Websites, Online Stores & Business Systems</title>
+    
+    <!-- Comprehensive Meta Description for SEO -->
+    <meta name="description" content="Get professional websites, online stores, and business systems at affordable prices. Dennis Maina offers custom web solutions for small businesses in Kenya." />
+
+    <!-- Strategic Keywords for SEO -->
+    <meta name="keywords" content="affordable website Kenya, cheap online store, business website Nairobi, M-Pesa payment integration, simple POS system, website maintenance Kenya" />
+
+    <!-- Robots Meta Tag -->
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://dennis-maina.vercel.app" />
+
+    <!-- Open Graph Tags for Social Media -->
+    <meta property="og:title" content="Dennis Maina | Affordable Web Development | Websites, Online Stores & Business Systems" />
+    <meta property="og:description" content="Professional websites and online stores at prices small businesses can afford. Get your business online today!" />
+    <meta property="og:image" content="https://dennis-maina.vercel.app/images/dennis-maina-og-image.jpg" />
+    <meta property="og:url" content="https://dennis-maina.vercel.app" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dennis Maina - Web Development" />
+    <meta property="og:locale" content="en_KE" />
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dennis Maina | Affordable Web Development | Websites & Online Stores" />
+    <meta name="twitter:description" content="Get professional websites and online stores at affordable prices for your small business." />
+    <meta name="twitter:image" content="https://dennis-maina.vercel.app/images/dennis-maina-twitter-image.jpg" />
+    <meta name="twitter:site" content="@DennisMaina" />
+
+    <!-- Additional Meta Tags for SEO -->
+    <meta name="author" content="Dennis Maina" />
+    <meta name="theme-color" content="#4F46E5" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+    <!-- Structured Data / Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Dennis Maina",
+      "jobTitle": "Web Developer & Software Engineer",
+      "description": "Affordable web development services for small businesses in Kenya, specializing in websites, online stores, and business systems.",
+      "url": "https://dennis-maina.vercel.app",
+      "sameAs": [
+        "https://www.linkedin.com/in/maina-mwangi/",
+        "https://medium.com/@Wamwagii"
+      ],
+      "knowsAbout": [
+        "Website Development",
+        "Online Stores", 
+        "Business Systems",
+        "M-Pesa Integration",
+        "Website Maintenance"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KE",
+        "addressRegion": "Nairobi"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Web Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website Development",
+              "description": "Professional websites for businesses"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Online Stores",
+              "description": "E-commerce websites for selling products online"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business Systems",
+              "description": "Custom systems for business operations"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "M-Pesa Integration",
+              "description": "M-Pesa payment integration for websites"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website Maintenance",
+              "description": "Ongoing website support and updates"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+
+    <!-- TailwindCSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#10B981',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+  <body>
+    <div class="bg-white">
+      <header class="absolute inset-x-0 top-0 z-50">
+        <nav class="flex items-center justify-between p-6 lg:px-8" aria-label="Global">
+          <div class="flex lg:flex-1">
+            <a href="index.html" class="-m-1.5 p-1.5">
+              <span class="sr-only">Dennis Maina</span>
+              <img class="h-8 w-auto" src="src/dmm.png" alt="DM Logo">
+            </a>
+          </div>
+          <div class="flex lg:hidden">
+            <button type="button" id="mobile-menu-button" class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700">
+              <span class="sr-only">Open main menu</span>
+              <svg class="size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+              </svg>
+            </button>
+          </div>
+          <div class="hidden lg:flex lg:gap-x-12">
+            <a href="work.html" class="text-sm/6 font-semibold text-gray-900">Work</a>
+            <a href="about.html" class="text-sm/6 font-semibold text-gray-900">About</a>
+            <a href="gallery.html" class="text-sm/6 font-semibold text-gray-900">Gallery</a>
+            <a href="contact.html" class="text-sm/6 font-semibold text-gray-900">Contact</a>
+          </div>
+        </nav>
+        <!-- Mobile menu, show/hide based on menu open state. -->
+        <div class="lg:hidden hidden" role="dialog" aria-modal="true" id="mobile-menu">
+          <!-- Background backdrop, show/hide based on slide-over state. -->
+          <div class="fixed inset-0 z-50 bg-black bg-opacity-50" id="mobile-menu-backdrop"></div>
+          <div class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
+            <div class="flex items-center justify-between">
+              <a href="index.html" class="-m-1.5 p-1.5">
+                <span class="sr-only">Dennis Maina</span>
+                <img class="h-8 w-auto" src="src/dmm.png" alt="DM Logo">
+              </a>
+              <button type="button" id="mobile-menu-close-button" class="-m-2.5 rounded-md p-2.5 text-gray-700">
+                <span class="sr-only">Close menu</span>
+                <svg class="size-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" data-slot="icon">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                </svg>
+              </button>
+            </div>
+            <div class="mt-6 flow-root">
+              <div class="-my-6 divide-y divide-gray-500/10">
+                <div class="space-y-2 py-6">
+                  <a href="work.html" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50">Work</a>
+                  <a href="about.html" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50">About</a>
+                  <a href="gallery.html" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50">Gallery</a>
+                  <a href="contact.html" class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50">Contacts</a>
+                </div>
+                <div class="py-6">
+                  <a href="#" class="-mx-3 block rounded-lg px-3 py-2.5 text-base/7 font-semibold text-gray-900 hover:bg-gray-50">mainawamwagii@gmail.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+    
+      <div class="relative isolate px-6 pt-14 lg:px-8">
+        <div class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80" aria-hidden="true">
+          <div class="relative left-[calc(50%-11rem)] aspect-1155/678 w-[36.125rem] -translate-x-1/2 rotate-[30deg] bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%-30rem)] sm:w-[72.1875rem]" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
+        </div>
+        <div class="mx-auto max-w-2xl py-32 sm:py-48 lg:py-56">
+          <div class="hidden sm:mb-8 sm:flex sm:justify-center">
+            <div class="relative rounded-full px-3 py-1 text-md/6 text-gray-600 ring-1 ring-gray-900/10 hover:ring-gray-900/20">
+             Build. Connect. Thrive <span class="absolute inset-0" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="text-center">
+            <h1 class="text-5xl tracking-tight text-balance text-gray-900 sm:text-7xl">Hi, I am Maina</h1>
+            <h3 class="mt-8 text-4xl text-pretty text-gray-500 sm:text-xl8">I craft Digital Solutions</h3>
+            <div class="mt-10 flex items-center justify-center gap-x-6">
+              <a href="mailto:mainaw@gmail.com" class="rounded-full p-4 bg-indigo-600/30 border backdrop-blur-lg text-sm/6 font-semibold text-indigo-600">Start Building Now <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)]" aria-hidden="true">
+          <div class="relative left-[calc(50%+3rem)] aspect-1155/678 w-[36.125rem] -translate-x-1/2 bg-linear-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%+36rem)] sm:w-[72.1875rem]" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
+        </div>
+      </div>
+    </div>
+<!-- Why Choose Me - Web Design & Development Services -->
+<section id="why-choose-me" class="bg-white py-16 sm:py-24" itemscope itemtype="https://schema.org/Service">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <span class="text-base font-semibold text-indigo-600" itemprop="serviceType">Web Design & Development</span>
+      <h2 class="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl" itemprop="name">
+        <span class="block">Results-Driven Web Solutions</span>
+        <span class="block text-indigo-600">Built for Your Success</span>
+      </h2>
+      <p class="mt-6 text-lg text-gray-600" itemprop="description">
+        Partner with a web developer who combines technical expertise with business acumen to create websites that drive growth and engagement.
+      </p>
+    </div>
+
+    <div class="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-4xl">
+      <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-12 lg:max-w-none lg:grid-cols-2 lg:gap-y-16">
+        <!-- Benefit 1 - Expertise -->
+        <div class="relative pl-16" itemprop="hasOfferCatalog" itemscope itemtype="https://schema.org/OfferCatalog">
+          <dt class="text-lg font-semibold text-gray-900">
+            <div class="absolute top-0 left-0 flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600">
+              <svg class="h-7 w-7 text-white" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+              </svg>
+            </div>
+            <span itemprop="name">Proven Web Development Expertise</span>
+          </dt>
+          <dd class="mt-2 text-base text-gray-600" itemprop="description">
+            With 4+ years specializing in e-commerce and portfolio websites, I've helped businesses increase online conversions by an average of 40%. My solutions are built on modern frameworks like React, Shopify, and WordPress.
+          </dd>
+          <meta itemprop="category" content="web development">
+        </div>
+
+        <!-- Benefit 2 - Custom Solutions -->
+        <div class="relative pl-16" itemprop="hasOfferCatalog" itemscope itemtype="https://schema.org/OfferCatalog">
+          <dt class="text-lg font-semibold text-gray-900">
+            <div class="absolute top-0 left-0 flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600">
+              <svg class="h-7 w-7 text-white" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" />
+              </svg>
+            </div>
+            <span itemprop="name">Tailored Business Solutions</span>
+          </dt>
+          <dd class="mt-2 text-base text-gray-600" itemprop="description">
+            Your website should reflect your unique brand identity. I create custom designs and functionality that align with your business goals, whether you need a portfolio showcase or a high-converting online store.
+          </dd>
+          <meta itemprop="category" content="custom web design">
+        </div>
+
+        <!-- Benefit 3 - Pricing -->
+        <div class="relative pl-16" itemprop="hasOfferCatalog" itemscope itemtype="https://schema.org/OfferCatalog">
+          <dt class="text-lg font-semibold text-gray-900">
+            <div class="absolute top-0 left-0 flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600">
+              <svg class="h-7 w-7 text-white" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
+              </svg>
+            </div>
+            <span itemprop="name">Transparent Pricing</span>
+          </dt>
+          <dd class="mt-2 text-base text-gray-600" itemprop="description">
+            Clear project quotes with no hidden fees. Choose from fixed-price packages for standard websites or flexible hourly rates for custom development work.
+          </dd>
+          <meta itemprop="category" content="web design pricing">
+        </div>
+
+        <!-- Benefit 4 - Support -->
+        <div class="relative pl-16" itemprop="hasOfferCatalog" itemscope itemtype="https://schema.org/OfferCatalog">
+          <dt class="text-lg font-semibold text-gray-900">
+            <div class="absolute top-0 left-0 flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-600">
+              <svg class="h-7 w-7 text-white" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+              </svg>
+            </div>
+            <span itemprop="name">Ongoing Support & Maintenance</span>
+          </dt>
+          <dd class="mt-2 text-base text-gray-600" itemprop="description">
+            Your website stays secure and up-to-date with optional maintenance plans. Includes security updates, performance optimization, and content changes.
+          </dd>
+          <meta itemprop="category" content="website maintenance">
+        </div>
+      </dl>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="mt-16 text-center">
+  <a href="mailto:dev@dennismaina.xyz" class="inline-flex items-center rounded-full border px-4 py-2 text-base font-medium text-indigo-600 shadow-sm hover:bg-indigo-700 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-colors duration-200 md:px-6 md:py-3 md:text-lg" aria-label="Get a free website consultation">
+    Get Your Free Website Audit
+    <svg class="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+    </svg>
+  </a>
+  <p class="mt-4 text-sm text-gray-500">Average response time: 2 business hours</p>
+</div>
+  </div>
+</section>
+    
+        <!-- Web Design Projects Section -->
+<section id="web-design-portfolio" class="bg-white py-16 sm:py-24">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="text-center">
+      <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mb-6">
+        My Web Design & Development Portfolio
+      </h2>
+      <p class="mx-auto max-w-2xl text-lg text-gray-600">
+        Professional web solutions from portfolios to e-commerce platforms
+      </p>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-2">
+      <!-- Project 1 - E-commerce -->
+      <article class="group relative" itemscope itemtype="https://schema.org/CreativeWork">
+        <a href="mmotors.php" class="block" aria-label="View M-motors motorcycle e-commerce project">
+          <div class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-gray-100">
+            <img
+              src="images/motorsbg.webp"
+              alt="M-motors motorcycle e-commerce website design"
+              class="h-full w-full object-cover transition-opacity duration-300 group-hover:opacity-90"
+              width="800"
+              height="600"
+              loading="lazy"
+              itemprop="image"
+            >
+          </div>
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold text-gray-900" itemprop="name">M-motors</h3>
+            <p class="mt-1 text-gray-600" itemprop="description">Custom motorcycle e-commerce platform with inventory management</p>
+            <span class="sr-only" itemprop="keywords">ecommerce, web design, development, motorcycle shop</span>
+          </div>
+        </a>
+      </article>
+
+      <!-- Project 2 - Fashion E-commerce -->
+      <article class="group relative" itemscope itemtype="https://schema.org/CreativeWork">
+        <a href="portias.html" class="block" aria-label="View Portia's Couture fashion e-commerce project">
+          <div class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-gray-100">
+            <img
+              src="images/portiass.png"
+              alt="Portia's Couture fashion e-commerce website"
+              class="h-full w-full object-cover transition-opacity duration-300 group-hover:opacity-90"
+              width="800"
+              height="600"
+              loading="lazy"
+              itemprop="image"
+            >
+          </div>
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold text-gray-900" itemprop="name">Portia's Couture</h3>
+            <p class="mt-1 text-gray-600" itemprop="description">Luxury fashion e-commerce platform with custom design elements</p>
+            <span class="sr-only" itemprop="keywords">fashion ecommerce, web design, clothing store</span>
+          </div>
+        </a>
+      </article>
+
+      <!-- Project 3 - Service Platform -->
+      <article class="group relative" itemscope itemtype="https://schema.org/CreativeWork">
+        <a href="iko.php" class="block" aria-label="View iKo parcel delivery service platform">
+          <div class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-gray-100">
+            <img
+              src="images/ikogall.png"
+              alt="iKo parcel delivery service web application"
+              class="h-full w-full object-cover transition-opacity duration-300 group-hover:opacity-90"
+              width="800"
+              height="600"
+              loading="lazy"
+              itemprop="image"
+            >
+          </div>
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold text-gray-900" itemprop="name">iKo</h3>
+            <p class="mt-1 text-gray-600" itemprop="description">Complete parcel delivery service platform with tracking system</p>
+            <span class="sr-only" itemprop="keywords">web application, delivery service, logistics platform</span>
+          </div>
+        </a>
+      </article>
+
+      <!-- Project 4 - Digital E-commerce -->
+      <article class="group relative" itemscope itemtype="https://schema.org/CreativeWork">
+        <a href="#" class="block" aria-label="View Game Hub digital distribution platform">
+          <div class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-gray-100">
+            <img
+              src="images/games_key.webp"
+              alt="Game Hub digital game e-commerce platform"
+              class="h-full w-full object-cover transition-opacity duration-300 group-hover:opacity-90"
+              width="800"
+              height="600"
+              loading="lazy"
+              itemprop="image"
+            >
+          </div>
+          <div class="mt-4">
+            <h3 class="text-xl font-semibold text-gray-900" itemprop="name">Game Keys</h3>
+            <p class="mt-1 text-gray-600" itemprop="description">Digital game distribution platform with instant delivery</p>
+            <span class="sr-only" itemprop="keywords">digital ecommerce, game store, web development</span>
+          </div>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+<script src="app.js"></script>
+<!-- Footer Section -->
+<footer class="bg-black text-white px-6 py-12 rounded-t-3xl w-full">
+  <div class="absolute inset-0 -z-10">
+    <div class="absolute inset-x-0 -top-40 transform-gpu overflow-hidden blur-3xl">
+      <div class="relative left-[calc(50%+3rem)] aspect-1155/678 w-[36.125rem] -translate-x-1/2 bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%+36rem)] sm:w-[72.1875rem]" style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"></div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-4xl sm:text-5xl font-light mb-8">Follow Me</h2>
+
+    <div class="space-y-4 mb-12">
+      <a href="https://www.behance.net/wamwagii"
+         class="flex justify-between items-center text-xl sm:text-2xl text-white border-b hover:text-indigo-400 transition-colors font-light"
+         target="_blank"
+         rel="noopener noreferrer">
+        <span>Behance</span>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+        </svg>
+      </a>
+      <a href="https://www.linkedin.com/in/maina-mwangi/"
+         class="flex justify-between items-center text-xl sm:text-2xl text-white border-b hover:text-indigo-400 transition-colors font-light"
+         target="_blank"
+         rel="noopener noreferrer">
+        <span>LinkedIn</span>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+        </svg>
+      </a>
+      <a href="https://medium.com/@Wamwagii"
+         class="flex justify-between items-center text-xl sm:text-2xl text-white border-b hover:text-indigo-400 transition-colors font-light"
+         target="_blank"
+         rel="noopener noreferrer">
+        <span>Medium</span>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+        </svg>
+      </a>
+    </div>
+
+    <div class="text-center">
+      <h4 class="text-3xl sm:text-4xl font-light mb-2">Have an idea?</h4>
+      <p class="text-xl sm:text-2xl mb-8 font-light">Tell me about it</p>
+
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-6 sm:gap-12">
+        <a href="mailto:mainawamwagii@gmail.com" class="text-xl sm:text-2xl text-white hover:text-indigo-400 transition-colors font-light">mainawamwagii@gmail.com</a>
+        <a href="https://api.whatsapp.com/send?phone=+254717340777" class="text-xl sm:text-2xl text-white hover:text-indigo-400 transition-colors font-light">+254 717 340 777</a>
+      </div>
+
+      <p class="mt-12 text-xl sm:text-2xl font-light">Signed, Dennis Maina</p>
+    </div>
+  </div>
+</footer>
+  </body>
+</html>
+   
